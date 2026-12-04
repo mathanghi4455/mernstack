@@ -1,0 +1,32 @@
+.one,th,td{
+border:1px solid black;
+border-collapse:collapse;
+width:100px;
+height:50px;
+border-color: brown;
+}
+th,td{
+    background-color: blueviolet;
+    border-radius:20px
+    
+}
+.parent{
+    
+    width:700px;
+    height:200px;
+     background-color: darkmagenta;
+     margin-top:20px;
+     margin-bottom: 40px;
+     margin-left:40px;
+     margin-right: 20;
+     padding-top:60px ;
+     padding-bottom:70px;
+     padding-left:50px;
+     padding-right:40px;
+}
+.child{
+    
+    width:500px;
+    height:50px;
+     background-color: rgb(232, 11, 129);
+}

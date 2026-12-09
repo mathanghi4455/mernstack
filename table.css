@@ -1,0 +1,20 @@
+table,th,td{
+    border:5px solid black;
+    border-collapse:collapse;
+    text-align:center;
+    border-spacing:30px;
+     border-bottom: 1px dotted #3e13c0;
+}
+th,td{
+    background-color: rgb(252, 132, 196);
+    border-radius:10px;
+    border-color: darkred;
+    padding:10px 10px 50px 5px;
+}
+td:nth-child(even), th:nth-child(odd) {
+  background-color: #4bb2b2;
+}
+
+tr :hover{
+background-color: gold;
+}

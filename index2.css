@@ -1,0 +1,113 @@
+.parent{
+    background-color: khaki;
+    font-size:9px;
+    text-align: center;
+    width:700px;
+    height:400px;
+
+}
+.child{
+    background-color: limegreen;
+    font: size 2em;
+    text-align:center;
+    width:30%;
+    height:20%;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size:30px;
+}
+h1{
+    font-size:2rem;
+background-color: blueviolet;
+}
+p{
+    
+    background-color: chocolate;
+    font-size:5rem;#
+
+}
+h2{
+    
+    background-color: grey;
+    font-size:4rem;
+}
+.pixel{
+    background-color: aqua;
+    font-size:10px;
+    height:20px;
+    width:200px;
+}
+.cm{
+    background-color: lightcoral;
+    font-size:2cm;
+    height:3cm;
+    width:8cm;
+}
+.mm{
+background-color: yellowgreen;
+font-size:20mm;
+height:45mm;
+width:70mm;
+}
+.pt{
+    background-color: rgb(205, 50, 58);
+font-size:50pt;
+height:50pt;
+width:100pt;
+}
+
+.pc{
+background-color: rgb(205, 50, 174);
+font-size:5pc;
+height:5pc;
+width:35pc;}
+.inch {
+    background-color: orange;
+    width: 3in;
+    height: 2in;
+    font-size: 0.3in;
+}
+.vw{
+    background-color: darkgreen;
+    width:50vw;
+    height:30px;
+    font-size:30px;
+}
+.vh{
+    background-color: rgb(90, 20, 33);
+    width:500px;
+    height:20vh;
+    font-size:20px;
+}
+#vmin{
+    background-color: darkorange
+    ;
+    width:30vmin;
+    height:20vmin;
+    font-size: 30px;
+}
+#vmax{
+background-color:rgb(180, 44, 89);
+width:50vmax;
+height:20vmax;
+font-size:50px
+}
+.lh {
+    font-size: 20px;
+    line-height: 2;
+    margin-bottom: 3lh;
+    background-color: yellow;
+}
+html {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.rlh {
+    margin-bottom: 3rlh;
+    background-color: lightgreen;
+}

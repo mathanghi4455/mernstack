@@ -1,0 +1,12 @@
+.para{
+    background-color: fuchsia;
+    width:250x;
+    height: 250px;
+    display:block
+    
+    
+}
+.p1{
+    background-color: aquamarine;
+    display:inline;
+}

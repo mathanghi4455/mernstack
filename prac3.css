@@ -1,0 +1,104 @@
+.parent{
+    background-color: bisque;
+height:500px;
+width:500px;
+}
+.box{
+   height: 50px;
+   width:50px;
+}
+.one{
+    background-color: greenyellow;
+    position:static;
+ 
+}
+.two{
+    background-color: lightcoral;
+    position: static;
+}
+.three{
+background-color: rgb(112, 160, 202);
+position:static;
+}
+.parent1{
+    background-color: lightseagreen;
+    height:500px;
+    width:500px;
+
+}
+.box1, .box2, .box3 {
+    height: 100px;
+    width: 100px;
+}
+.box1{
+    background-color: hotpink;
+    position: relative;
+    top:20px;
+    bottom: 30px;
+    z-index: 1;
+}
+.box2{
+    background-color: rgb(0, 255, 191);
+    position: relative;
+    z-index: 2;
+}
+.box3{
+    background-color: chartreuse;
+    position: relative;
+    z-index: 3;
+}
+.parentA {
+    background-color: rgb(114, 93, 114);
+    height: 500px;
+    width: 500px;
+    position: relative;
+}
+
+.b1 .b2 .b3 {
+    height: 100px;
+    width: 100px;
+}
+
+.b1 {
+    background-color: mediumslateblue;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+
+}
+
+.b2 {
+    background-color: mediumvioletred;
+    position: absolute;
+    z-index: -9999;
+}
+
+.b3 {
+    background-color: violet;
+    position: absolute;
+    z-index: -2;
+}
+.para{
+    position: static;
+}
+.navbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: blueviolet;
+    padding: 15px;
+    color: white;
+}
+.parag{
+    position: static;
+}
+.nav{
+    position: sticky;
+    background-color: yellow;
+    padding: 20px;
+    right:0;
+    top:0;
+    height:100px
+}
